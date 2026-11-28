@@ -1,0 +1,37 @@
+import Image from 'next/image'
+import { SectionTitle } from '@/components/ui'
+import { pageMetadata } from '@/lib/site'
+
+export const metadata = pageMetadata(
+  'Обо мне',
+  'Сергей Чернобривец. Образование в области практической психологии и психологического консультирования.',
+  '/about',
+)
+
+export default function AboutPage() {
+  return <>
+    <section className="section sage">
+      <div className="wrap split">
+        <div>
+          <p className="eyebrow"><span />ОБО МНЕ</p>
+          <h1 className="page-heading">Сергей Чернобривец</h1>
+          <p>В 2025 году я завершил программу профессиональной переподготовки «Практическая психология и современные методы психотерапии» на факультете психологии МГУ имени М. В. Ломоносова.</p>
+        </div>
+        <div className="arch media">
+          <Image fill sizes="(max-width: 750px) 100vw, 50vw" src="/images/about-graduation.jpg" alt="Сергей Чернобривец на выпуске у факультета психологии МГУ" style={{ objectPosition: 'center 42%' }} />
+        </div>
+      </div>
+    </section>
+    <section className="section">
+      <div className="wrap split">
+        <div>
+          <SectionTitle>Образование</SectionTitle>
+          <p>Диплом о профессиональной переподготовке в области психологического консультирования.</p>
+        </div>
+        <a href="/images/about-diploma.jpg" aria-label="Открыть диплом в полном размере">
+          <Image width={1100} height={825} sizes="(max-width: 750px) 100vw, 50vw" src="/images/about-diploma.jpg" alt="Диплом о профессиональной переподготовке МГУ имени М. В. Ломоносова" style={{ width: '100%', height: 'auto', display: 'block' }} />
+        </a>
+      </div>
+    </section>
+  </>
+}
