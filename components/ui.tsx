@@ -63,13 +63,13 @@ export function AuthorPortrait() {
 
 export function About() {
   return <section id="about" className="section sage"><div className="wrap split">
-    <AuthorPortrait />
+    <div className="arch media"><Image fill sizes="(max-width:750px) 100vw, 50vw" src="/images/window.jpg" alt="Мягкий дневной свет в интерьере" /></div>
     <div><SectionTitle label="О ПРОЕКТЕ">Время для себя</SectionTitle>
       <p>В «Точке опоры» предусмотрены индивидуальные встречи, программы на несколько консультаций и группа для обсуждения повседневных вопросов.</p>
       <div className="divider" />
-      <h3>Обо мне</h3>
+      <h3>О специалисте и квалификации</h3>
       <p>Образование и диплом Сергея Чернобривца.</p>
-      <Link className="btn outline" href="/about">Подробнее обо мне</Link>
+      <Link className="btn outline" href="/about">Обо мне</Link>
     </div>
   </div></section>
 }

@@ -1,5 +1,5 @@
 import Image from 'next/image'
-import { About, AuthorPortrait, ClubPreview, FAQ, Hero, ProgramCard, SectionTitle, ServiceCard } from '@/components/ui'
+import { About, ClubPreview, FAQ, Hero, ProgramCard, SectionTitle, ServiceCard } from '@/components/ui'
 import { BookingForm } from '@/components/BookingForm'
 import { services } from '@/lib/catalog'
 import { draft, pageMetadata } from '@/lib/site'
@@ -36,7 +36,7 @@ export default function Home() {
   </div></section>
   <section id="consultation-topics" className="section sand"><div className="wrap">
    <div className="consultation-topics-heading">
-    <AuthorPortrait />
+    <Image className="consultation-portrait" src="/images/consultation-portrait.jpg" width={512} height={512} alt="Портрет автора проекта" />
     <SectionTitle>С какими запросами можно обратиться</SectionTitle>
    </div>
    <div className="cards consultation-topics">
