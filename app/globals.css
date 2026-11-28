@@ -80,8 +80,10 @@ details>p{margin-top:10px}
 .lined li:first-child,.faq details:first-child{border-top:1px solid var(--line)}
 .faq summary{font-weight:750}
 .split > .author-portrait{width:clamp(170px,28vw,310px);margin:0 auto}
-.about-graduation-wrap{display:grid;padding-bottom:clamp(32px,6vw,76px)}
-.about-graduation{display:block;width:100%;max-width:380px;height:auto;justify-self:center;border-radius:4px}
+.about-graduation-wrap{margin-block:0 clamp(32px,6vw,76px)}
+.about-graduation-frame{position:relative;isolation:isolate;display:grid;grid-template-columns:1fr auto;align-items:center;overflow:hidden;min-height:clamp(250px,34vw,400px);padding:clamp(18px,5vw,56px);border:1px solid var(--gold);border-radius:4px;background:#efe3d1}
+.about-graduation-lettering{position:absolute;inset-inline-start:5%;top:50%;transform:translateY(-50%);font:italic 550 clamp(88px,23vw,290px)/.9 var(--serif);letter-spacing:-.08em;color:#a66945;opacity:.28;z-index:-1}
+.about-graduation{display:block;grid-column:2;width:clamp(108px,24vw,200px);height:auto;border-radius:3px}
 .arch{border-radius:50% 50% 2px 2px / 40% 40% 2px 2px;overflow:hidden}
 .media{position:relative;min-height:clamp(280px,32vw,460px);background:var(--sage)}
 .divider{border-top:1px solid var(--line);margin:28px 0}

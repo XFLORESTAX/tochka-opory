@@ -31,16 +31,19 @@ export default function AboutPage() {
         </a>
       </div>
     </section>
-    <div className="wrap about-graduation-wrap">
+    <figure className="wrap about-graduation-wrap">
+      <div className="about-graduation-frame">
+        <span className="about-graduation-lettering" aria-hidden="true">МГУ</span>
         <Image
           className="about-graduation"
           width={693}
           height={1178}
-          sizes="(max-width: 420px) calc(100vw - 36px), 380px"
+          sizes="(max-width: 600px) 148px, 200px"
           src="/images/about-graduation.jpg"
           alt="Сергей Чернобривец на выпуске у факультета психологии МГУ"
         />
-    </div>
+      </div>
+    </figure>
     <section className="section sage">
       <div className="wrap">
         <SectionTitle>Документы к диплому</SectionTitle>
