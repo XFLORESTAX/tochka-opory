@@ -17,9 +17,14 @@ export default function AboutPage() {
           <h1 className="page-heading">Сергей Чернобривец</h1>
           <p>В 2025 году я завершил программу профессиональной переподготовки «Практическая психология и современные методы психотерапии» на факультете психологии МГУ имени М. В. Ломоносова.</p>
         </div>
-        <div className="arch media">
-          <Image fill sizes="(max-width: 750px) 100vw, 50vw" src="/images/about-graduation.jpg" alt="Сергей Чернобривец на выпуске у факультета психологии МГУ" style={{ objectPosition: 'center 42%' }} />
-        </div>
+        <Image
+          className="about-graduation"
+          width={693}
+          height={1178}
+          sizes="(max-width: 420px) calc(100vw - 36px), 380px"
+          src="/images/about-graduation.jpg"
+          alt="Сергей Чернобривец на выпуске у факультета психологии МГУ"
+        />
       </div>
     </section>
     <section className="section">

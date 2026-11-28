@@ -79,6 +79,7 @@ details>p{margin-top:10px}
 .lined li,.faq details{border-bottom:1px solid var(--line);padding:13px 0}
 .lined li:first-child,.faq details:first-child{border-top:1px solid var(--line)}
 .faq summary{font-weight:750}
+.about-graduation{display:block;width:100%;max-width:380px;height:auto;justify-self:center;border-radius:4px}
 .arch{border-radius:50% 50% 2px 2px / 40% 40% 2px 2px;overflow:hidden}
 .media{position:relative;min-height:clamp(280px,32vw,460px);background:var(--sage)}
 .divider{border-top:1px solid var(--line);margin:28px 0}
