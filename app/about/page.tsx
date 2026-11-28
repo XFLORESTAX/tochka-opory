@@ -1,5 +1,5 @@
 import Image from 'next/image'
-import { SectionTitle } from '@/components/ui'
+import { AuthorPortrait, SectionTitle } from '@/components/ui'
 import { pageMetadata } from '@/lib/site'
 
 export const metadata = pageMetadata(
@@ -17,14 +17,7 @@ export default function AboutPage() {
           <h1 className="page-heading">Сергей Чернобривец</h1>
           <p>Учился на факультете психологии МГУ имени М. В. Ломоносова.</p>
         </div>
-        <Image
-          className="about-graduation"
-          width={693}
-          height={1178}
-          sizes="(max-width: 420px) calc(100vw - 36px), 380px"
-          src="/images/about-graduation.jpg"
-          alt="Сергей Чернобривец на выпуске у факультета психологии МГУ"
-        />
+        <AuthorPortrait />
       </div>
     </section>
     <section className="section">
@@ -38,6 +31,16 @@ export default function AboutPage() {
         </a>
       </div>
     </section>
+    <div className="wrap about-graduation-wrap">
+        <Image
+          className="about-graduation"
+          width={693}
+          height={1178}
+          sizes="(max-width: 420px) calc(100vw - 36px), 380px"
+          src="/images/about-graduation.jpg"
+          alt="Сергей Чернобривец на выпуске у факультета психологии МГУ"
+        />
+    </div>
     <section className="section sage">
       <div className="wrap">
         <SectionTitle>Документы к диплому</SectionTitle>

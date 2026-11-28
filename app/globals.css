@@ -68,7 +68,7 @@ summary::after{content:"+";font-size:1.25rem;font-weight:450}
 details[open]>summary::after{content:"−"}
 details>p{margin-top:10px}
 .consultation-topics-heading{text-align:center}
-.consultation-portrait{display:block;width:clamp(112px,19vw,170px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;margin:0 auto 22px;padding:5px;border:1px solid #b79b68;background:var(--milk)}
+.author-portrait{display:block;width:clamp(112px,19vw,170px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;margin:0 auto 22px;padding:5px;border:1px solid #b79b68;background:var(--milk)}
 .consultation-topics{align-items:start}
 .consultation-topic summary{display:grid;grid-template-columns:20px minmax(0,1fr) auto;gap:10px;min-height:66px;padding:10px 12px}
 .consultation-topic summary:hover{background:var(--milk)}
@@ -79,6 +79,8 @@ details>p{margin-top:10px}
 .lined li,.faq details{border-bottom:1px solid var(--line);padding:13px 0}
 .lined li:first-child,.faq details:first-child{border-top:1px solid var(--line)}
 .faq summary{font-weight:750}
+.split > .author-portrait{width:clamp(170px,28vw,310px);margin:0 auto}
+.about-graduation-wrap{display:grid;padding-bottom:clamp(32px,6vw,76px)}
 .about-graduation{display:block;width:100%;max-width:380px;height:auto;justify-self:center;border-radius:4px}
 .arch{border-radius:50% 50% 2px 2px / 40% 40% 2px 2px;overflow:hidden}
 .media{position:relative;min-height:clamp(280px,32vw,460px);background:var(--sage)}
