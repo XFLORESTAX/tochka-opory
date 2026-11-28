@@ -31,10 +31,10 @@ export default function AboutPage() {
       <div className="wrap split">
         <div>
           <SectionTitle>Образование</SectionTitle>
-          <p>Диплом о профессиональной переподготовке в области психологического консультирования. Программа «Практическая психология и современные методы психотерапии» — 500 часов.</p>
+          <p>Диплом МГУ в области психологического консультирования. Программа «Практическая психология и современные методы психотерапии» — 500 часов.</p>
         </div>
         <a href="/images/about-diploma.jpg" aria-label="Открыть диплом в полном размере">
-          <Image width={1100} height={825} sizes="(max-width: 750px) 100vw, 50vw" src="/images/about-diploma.jpg" alt="Диплом о профессиональной переподготовке МГУ имени М. В. Ломоносова" style={{ width: '100%', height: 'auto', display: 'block' }} />
+          <Image width={1100} height={825} sizes="(max-width: 750px) 100vw, 50vw" src="/images/about-diploma.jpg" alt="Диплом МГУ имени М. В. Ломоносова" style={{ width: '100%', height: 'auto', display: 'block' }} />
         </a>
       </div>
     </section>
