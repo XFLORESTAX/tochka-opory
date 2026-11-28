@@ -33,7 +33,13 @@ export default function AboutPage() {
     </section>
     <figure className="wrap about-graduation-wrap">
       <div className="about-graduation-frame">
-        <span className="about-graduation-lettering" aria-hidden="true">МГУ</span>
+        <Image
+          className="about-mgu-mark"
+          width={146}
+          height={219}
+          src="/images/about-mgu-mark.png"
+          alt="Эмблема МГУ имени М. В. Ломоносова"
+        />
         <Image
           className="about-graduation"
           width={693}
