@@ -61,6 +61,12 @@ export default function AboutPage() {
             </a>
           </figure>
           <figure>
+            <figcaption>Приложение к диплому — дисциплины и оценки</figcaption>
+            <a href="/images/about-supplement-disciplines.jpg">
+              <Image width={960} height={1280} src="/images/about-supplement-disciplines.jpg" alt="Вторая страница приложения к диплому МГУ с дисциплинами, часами и оценками" style={{ maxWidth: '100%', height: 'auto' }} />
+            </a>
+          </figure>
+          <figure>
             <figcaption>Сертификат о дополнительных дисциплинах — 120 часов</figcaption>
             <a href="/images/about-certificate.jpg">
               <Image width={622} height={900} src="/images/about-certificate.jpg" alt="Сертификат МГУ о дополнительных дисциплинах" style={{ maxWidth: '100%', height: 'auto' }} />
