@@ -15,7 +15,7 @@ export default function AboutPage() {
         <div>
           <p className="eyebrow"><span />ОБО МНЕ</p>
           <h1 className="page-heading">Сергей Чернобривец</h1>
-          <p>В 2025 году я завершил программу профессиональной переподготовки «Практическая психология и современные методы психотерапии» на факультете психологии МГУ имени М. В. Ломоносова.</p>
+          <p>Учился на факультете психологии МГУ имени М. В. Ломоносова.</p>
         </div>
         <Image
           className="about-graduation"
@@ -31,7 +31,7 @@ export default function AboutPage() {
       <div className="wrap split">
         <div>
           <SectionTitle>Образование</SectionTitle>
-          <p>Диплом о профессиональной переподготовке в области психологического консультирования. Объём программы — 500 часов.</p>
+          <p>Диплом о профессиональной переподготовке в области психологического консультирования. Программа «Практическая психология и современные методы психотерапии» — 500 часов.</p>
         </div>
         <a href="/images/about-diploma.jpg" aria-label="Открыть диплом в полном размере">
           <Image width={1100} height={825} sizes="(max-width: 750px) 100vw, 50vw" src="/images/about-diploma.jpg" alt="Диплом о профессиональной переподготовке МГУ имени М. В. Ломоносова" style={{ width: '100%', height: 'auto', display: 'block' }} />
